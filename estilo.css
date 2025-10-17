@@ -1,0 +1,101 @@
+/* Encabezado con fondo gráfico */
+header {
+  background: url('https://www.tarlogic.com/wp-content/uploads/2023/09/Buenas-practicas-ciberseguridad-IA-1.webp') no-repeat center center;
+  background-size: cover;
+  padding: 30px 0;
+}
+
+/* Menú horizontal con botones estilo Tarlogic */
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  margin: 0 10px;
+}
+
+nav ul li a {
+  display: block;
+  padding: 10px 20px;
+  background-color: #ccc;
+  color: #333;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+nav ul li a.active {
+  background-color: #000;
+  color: #fff;
+}
+
+nav ul li a:hover {
+  background-color: #888;
+  color: #fff;
+}
+
+/* Contenido principal */
+main.contenedor {
+  display: flex;
+  padding: 40px;
+  background-color: #f5f5f5;
+}
+
+/* Columna izquierda */
+.col-izquierda {
+  width: 30%;
+  padding-right: 20px;
+}
+
+.logo, .trigo {
+  width: 100%;
+  max-width: 180px;
+  margin-bottom: 20px;
+}
+
+/* Columna derecha */
+.col-derecha {
+  width: 70%;
+}
+
+h1 {
+  font-size: 2em;
+  color: #003366;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 1.1em;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+/* Imagen destacada */
+.girasol {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+/* Certificación */
+.certificacion {
+  margin-top: 20px;
+  background-color: #e0f7fa;
+  padding: 10px;
+  border-left: 5px solid #00bcd4;
+  font-weight: bold;
+}
+
+/* Pie de página */
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
